@@ -36,6 +36,18 @@ Building the lower-level version first gave me a much clearer understanding of w
 
 ---
 
+## Tradeoffs & Design Decisions
+
+- Used explicit while loops and manual json.loads parsing instead of frameworks to master execution control flow and token mechanics.
+
+---
+
+## What I'd Do Differently / Next Improvements
+
+- Add automated exponential backoff retries for rate limits.
+
+---
+
 ## Tech stack
 
 | Layer        | Technology                   |
